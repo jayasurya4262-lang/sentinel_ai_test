@@ -1,0 +1,10 @@
+X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+
+[SENTINEL AI THREAT SIMULATION]
+Simulation: PowerShell Execution
+EventType: PowerShell Executed
+Description: Suspicious PowerShell script executing encoded payload with network activity
+Metrics: {"powershell_count": 2, "network_count": 20, "process_count": 2, "event_count": 1}
+Risk Score: 63/100
+Module: Process Monitor
+Timestamp: 2026-08-13T20:41:07.220879

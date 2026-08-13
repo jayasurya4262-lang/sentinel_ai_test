@@ -1,0 +1,10 @@
+X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+
+[SENTINEL AI THREAT SIMULATION]
+Simulation: Registry Tampering
+EventType: Registry Change
+Description: Modification to HKLM\Software\Policies\Microsoft\Windows Defender
+Metrics: {"registry_count": 0, "process_count": 1, "event_count": 1}
+Risk Score: 68/100
+Module: Registry Monitor
+Timestamp: 2026-08-13T20:41:12.203978

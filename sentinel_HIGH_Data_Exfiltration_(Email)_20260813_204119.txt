@@ -1,0 +1,10 @@
+X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+
+[SENTINEL AI THREAT SIMULATION]
+Simulation: Data Exfiltration (Email)
+EventType: Email Sent
+Description: Large volume of emails with attachments sent to external domains
+Metrics: {"process_count": 2, "network_count": 5, "event_count": 1}
+Risk Score: 59/100
+Module: DLP Monitor
+Timestamp: 2026-08-13T20:41:19.738537
